@@ -1,0 +1,4 @@
+@import "tailwindcss";
+body {
+  @apply bg-gradient-to-b from-[#101319] to-[#25303d] text-white antialiased;
+}
